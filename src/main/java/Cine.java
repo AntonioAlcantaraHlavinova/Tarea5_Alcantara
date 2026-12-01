@@ -18,4 +18,16 @@ public class Cine {
             peliculas.add(pelicula);
         }
     }
+    public List<Pelicula> buscarPorDirector(String director) {
+        List<Pelicula> resultado = new ArrayList<>();
+        if (director == null) {
+            return resultado;
+        }
+        for (Pelicula p : peliculas) {
+            if (p.getDirector().equalsIgnoreCase(director)) {
+                resultado.add(p);
+            }
+        }
+        return resultado;
+    }
 }
