@@ -11,4 +11,11 @@ public class Cine {
     public List<Pelicula> getPeliculas() {
         return peliculas;
     }
+
+
+    public void agregarPelicula(Pelicula pelicula) {
+        if (pelicula != null) {
+            peliculas.add(pelicula);
+        }
+    }
 }
