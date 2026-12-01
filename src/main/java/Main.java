@@ -11,5 +11,7 @@ public class Main {
         for (Pelicula p : deMiyazaki) {
             System.out.println(p);
         }
+
+        System.out.println("Total encontradas: " + deMiyazaki.size());
     }
 }
